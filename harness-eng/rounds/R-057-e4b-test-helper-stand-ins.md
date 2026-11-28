@@ -119,3 +119,45 @@ Draw job 68751 (d2) failed at start: its card had 25.0 GiB free, under the fixed
 the share from what the card has left (`HENG_GPU_MIN=0.30` for this model); d2 is resubmitted under the same id.
 
 Draw job 68752 (d3) failed at start the same way as 68751 (fixed 0.70 share on a card with 25 GiB free), no task run; resubmitted under the same id as job 68777 with the sizing guard.
+
+## Results (2026-11-28): draws d1..d4, jobs 68750, 68754, 68777, 68753
+
+All four draws ran with the two modules absent at grading (`--task-envs env/taskenvs-nosnap`), 79 tasks each.
+
+| | d1 | d2 | d3 | d4 | mean |
+|---|---|---|---|---|---|
+| Solved | 7 | 12 | 11 | 6 | 9.00 |
+| Mean task wall, s | 149 | 139 | 163 | 141 | 148 |
+| Seconds per solver call | 9.0 | 8.6 | 10.4 | 8.5 | 9.1 |
+
+Comparators, eight control draws each (`R-041-e4b-rcheck-d1..d8`):
+
+| Comparator | Solves per draw | Paired difference | 90% interval |
+|---|---|---|---|
+| Control regraded without the modules (D-013; d5..d8 added by CPU jobs 68795-68798) | 6, 8, 8, 6, 7, 6, 6, 6 = 6.62 | +2.38 | +0.25 to +4.75 |
+| Control as run, both modules installed | 9, 9, 10, 7, 8, 7, 8, 7 = 8.12 | +0.88 | −0.75 to +2.50 |
+
+Readings as written:
+
+- **Speed check (added before the draws):** control draws d1..d4 ran at 9.5, 10.0, 8.2 and 9.2 s per solver call
+  (mean 9.2). The slowest arm draw (d3) is 13% above that mean, under the 15% line. No draw is marked slowed.
+- **Reading 2, d1 kill gate:** 7 solved against a floor of 4.00 (7.00 minus 3); mean task wall 149 s against a
+  control mean of 155 s (d1..d4). Not killed.
+- **Reading 3, mechanism:**
+  - Exact command: 265 of 316 tasks, 84%. Bar of 90% **missed**. In 35 of the 51 misses the `prepare` agent
+    answered without making its call; in the others the command was miscopied (45 of 51 shorter than the original
+    or absent, 6 longer).
+  - Stand-in carried in the graded patch: 152 of 176 task-draws, 86%, over the 44 tasks that carried one in at
+    least one draw. Bar of 85% met. The 44 is a lower bound on the tasks whose tests import a module.
+- **Reading 4, decision:** +2.38 with the interval's low end at +0.25. Bar (+2.0 or more, low end above 0) **met**:
+  kept as the E4B upload candidate. Against the first four regraded control draws alone the figure is +2.00 with
+  an interval of −0.25 to +4.50; the pre-registration names the eight-draw comparator for the decision.
+- **Reading 5, harm flag:** +0.88 against the control with both modules installed; no harm.
+
+What this does and does not show:
+
+- Where the two modules are missing at grading, this tree solves about 2.4 more tasks of 79 per draw than the
+  current E4B tree. Where they are installed it is not distinguishable from it.
+- Which case the official scorer is in remains unknown; only an upload can tell.
+- Four draws with a wide interval; d2 and d3 carry the gain (12, 11) while d1 and d4 sit at the control's level.
+- The mechanism miss is a lead: about one task in nine got no stand-ins because `prepare` skipped its call.
