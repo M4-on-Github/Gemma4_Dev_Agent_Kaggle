@@ -89,3 +89,50 @@ on a clean card they run at 0.90 as the control did; on a part-held card the ser
 0.65 the job stops before starting. Added check, fixed now: seconds per model call in each draw against the
 control's. A draw more than 15% slower is marked slowed; the wall clause of the d1 gate and the wall-ratio flag
 are not applied to slowed draws, and the decision is read both with and without them.
+
+## Results (2026-11-28): draws d1..d4, jobs 68755-68758
+
+All four draws ran with the two modules absent at grading (`--task-envs env/taskenvs-nosnap`), 79 tasks each. No
+job logged a part-held card at start.
+
+| | d1 | d2 | d3 | d4 | mean |
+|---|---|---|---|---|---|
+| Solved | 31 | 30 | 27 | 28 | 29.00 |
+| Empty patch | 8 | 11 | 9 | 8 | 9.0 |
+| Mean task wall, s | 417 | 396 | 431 | 460 | 426 |
+| Seconds per model call | 16.6 | 13.7 | 15.2 | 17.6 | 15.8 |
+
+Comparators, eight control draws (`R-037-31b-kfctl-d1..d8`):
+
+| Comparator | Solves per draw | Paired difference, four draws | 90% interval | Without d4 |
+|---|---|---|---|---|
+| Control regraded without the modules (D-012) | 22.62 | +6.38 | +2.50 to +10.62 | +6.71 (+2.58 to +11.00) |
+| Control as run, both modules installed | 30.38 | −1.38 | −3.75 to +1.00 | −1.04 (−3.38 to +1.29) |
+
+Readings as written:
+
+- **Speed check (added before the draws):** the control's eight draws ran at 14.4 to 16.8 s per model call, mean
+  15.3. d4 is at 17.6, 15.4% above the mean, so d4 is marked slowed; d1 to d3 are within 9%. The decision is
+  given with and without d4 above; it does not change.
+- **d1 kill gate:** 8 empty (limit 25), mean task wall 417 s (limit 452 s). Not killed.
+- **Mechanism:** the first tool call is the exact command in 303 of 316 tasks, 96% (bar 90%, met). A stand-in is
+  in the graded patch in 172 of 176 task-draws, 98%, over the 44 tasks that carried one in any draw (bar 85%,
+  met).
+- **Decision:** +6.38 with the interval's low end at +2.50. Bar (+5.0 with the low end above +2.0) **met**: kept
+  as the 31B upload candidate.
+- **Harm flag against the control with both modules installed:** −1.38, inside the −2.0 line. Not flagged. The
+  interval reaches −3.75, so a real cost of that size is not excluded.
+- **Wall-ratio flag:** d1 to d3 average 415 s against the control's 385.6 s, ratio 1.08, above the 1.06 line.
+  **Flagged.** (With slowed d4: 426 s, 1.10.)
+
+What this does and does not show:
+
+- Where the two modules are missing at grading, this tree solves about 6.4 more tasks of 79 per draw than the
+  current 31B tree: 0.37 against 0.29 on this cohort.
+- Where they are installed, it is 1.4 lower, not distinguishable from no change at four draws.
+- The tree is slower: about 30 s more per task. Tasks at the time cap number 81 over four draws (20 per draw)
+  against 14 to 17 in the control's first four. In 26 task-draws the graded patch holds stand-ins and no source
+  change; with the 36 empty patches that is 15.5 tasks per draw without a source change, against 11.8 empty in
+  the control.
+- Which case the official scorer is in remains unknown; only an upload can tell. On Kaggle's slower cards the
+  wall cost has to fit the 12 h budget.
