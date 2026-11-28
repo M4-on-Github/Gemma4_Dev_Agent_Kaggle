@@ -28,3 +28,7 @@ three parts before submitting). Validator: the two known errors only.
    patches ending in an import error from the repository's own package; tool calls and wall per task.
 
 **Blind guess.** The command is run in half the tasks or more: 55%. Extension: 15%. Promote: 7%.
+
+## Note (2026-11-28): draw 4 job replaced before it started
+
+Job 68335 (d4) could never start: it excluded pleiades-0-23 from its original submission and was later pinned to that same node by mistake. It ran no task. It is replaced by job 68811 with the same arguments and no node settings.
