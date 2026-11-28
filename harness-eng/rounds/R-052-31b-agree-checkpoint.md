@@ -69,3 +69,27 @@ draws: 35%. Extension: 25%. Mean wall above 452 s: 65%.
   were seen in the diagnosis and are void too. The kill gate is read again on the first rerun draw.
 - **Rerun.** Same tree, same cohort, `--concurrency 1`, run ids `R-052-31b-agree-r1..r4`, job time limit 15 h
   (79 tasks at up to 610 s is 13.4 h). Readings 2-5 apply to r1..r4 as written. Nothing else changes.
+
+## Results (2026-11-28): reruns r1..r4 at `--concurrency 1`, jobs 68544-68547
+
+| | r1 | r2 | r3 | r4 | mean |
+|---|---|---|---|---|---|
+| Tasks graded | 79 | 78 | 79 | 79 | |
+| Solved | 30 | 33 | 35 | 30 | 32.00 |
+| Empty patch | 1 | 0 | 0 | 1 | 0.5 |
+| Mean task wall, s | 492 | 473 | 493 | 480 | 485 |
+| Tasks at the time cap | 41 | 33 | 45 | 36 | 39 |
+| Tasks with a submit | 60 | 67 | 67 | 67 | 65 |
+| Solve calls per task | 5.7 | 5.3 | 5.4 | 5.5 | 5.5 |
+| Verdicts FINAL / KEEP | 33 / 2 | 40 / 4 | 34 / 3 | 38 / 3 | |
+
+- Jobs 68545 (r2) and 68547 (r4) ended with an out-of-memory state at the 96 GB job limit. r4 had graded all 79
+  tasks; r2 had graded 78, and its missing task is dropped from the paired comparison (78 tasks).
+- **Reading 2, r1 kill gate:** 1 empty patch (limit 25); 0 tasks graded on a tree with deleted files. Not killed.
+- **Reading 3, decision:** paired difference against kfctl x8 is **+1.62** solves per draw, 90% interval −1.25 to
+  +4.50. The +1.5 line is met: **extend to eight draws.** Draws r5..r8 are submitted with the same arguments and
+  a 128 GB memory limit. Not a gain yet; the interval includes zero.
+- **Reading 4, time (reported, not gated):** mean task wall 485 s with one task at a time, against 386 s for the
+  control with four tasks at a time. Half the tasks end at the time cap. A draw of 79 tasks takes about 10.7 h
+  on one Ada card, so as built the tree does not fit 120 tasks into Kaggle's 12 h unless tasks run in parallel
+  there at a similar speed, which the L4 stream-speed measurement (handoff H-005) has not yet shown.
