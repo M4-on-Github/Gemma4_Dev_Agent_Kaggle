@@ -93,3 +93,19 @@ draws: 35%. Extension: 25%. Mean wall above 452 s: 65%.
   control with four tasks at a time. Half the tasks end at the time cap. A draw of 79 tasks takes about 10.7 h
   on one Ada card, so as built the tree does not fit 120 tasks into Kaggle's 12 h unless tasks run in parallel
   there at a similar speed, which the L4 stream-speed measurement (handoff H-005) has not yet shown.
+
+## Results, eight draws (2026-11-29): r5..r8, jobs 68803-68806
+
+| | r5 | r6 | r7 | r8 |
+|---|---|---|---|---|
+| Solved | 31 | 28 | 31 | 29 |
+| Empty patches | 0 | 1 | 0 | 2 |
+| Mean task wall, s | 487 | 486 | 484 | 498 |
+
+All four jobs completed (10.7-11.0 h, `--mem=128G`), 79 tasks each.
+
+- **Reading 3, eight-draw decision:** r1..r8 = 30, 33, 35, 30, 31, 28, 31, 29 = 30.88 against kfctl x8 (30.38), paired
+  on the 78 tasks all graded: **+0.50**, 90% interval −1.75 to +2.62. Promote bar (+2.0, low end above 0) **not met**;
+  harm line (−1.5) not crossed. **Not kept.** r5..r8 alone: −0.62 (−2.75 to +1.38); the four-draw +1.62 was in
+  large part draw noise.
+- The layout costs 1.26 times the control's wall (486 against 385.6 s) for no measurable gain.
