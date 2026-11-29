@@ -1,0 +1,6 @@
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 29  # harness-eng H-006 2026-11-29: 28 -> 29, returns the call the stand-in command takes (Kaggle runs are call-bound: 37.5% of 31B tasks end at the call cap)
+  max_time_minutes: 8  # was 9.9 on the cluster; harness-eng R-037 2026-11-25: cluster stand-in for Kaggle 8 min (x1.2375, Kaggle 28.7 vs cluster 23.2 tok/s per stream)
+  # harness-eng R-056 2026-11-29: 9.9 -> 8, the Kaggle cap of submissions 11-13 and 17 (EXP-027); this tree is the upload copy of trees/31b-kf-vend
+  max_turns: 80

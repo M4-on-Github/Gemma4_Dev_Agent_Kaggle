@@ -49,15 +49,29 @@ Where the modules are installed the command does nothing.
 
 ## 4. Time on the scorer
 
-- 31B: the command costs about 30 s per task on the cluster (wall ratio 1.08-1.09 against the control). The shipped
-  base's Kaggle profile (EXP-028) projected 10.04 h; scaled by 1.09 that is **about 10.9 h of the 12 h limit**. A
-  hidden set that runs slower than the public one could exceed it, and a timeout scores zero (submission 2).
+- 31B, upper bound: the command costs about 30 s per task on the cluster (wall ratio 1.08-1.09). The shipped base's
+  Kaggle profile (EXP-028) projected 10.04 h; scaled by 1.09 that is about 10.9 h of the 12 h limit.
+- 31B, Kaggle-faithful estimate (added 2026-11-29): the cluster is time-bound, Kaggle is call-bound
+  (`final-week-plan.md`, "Kaggle against cluster": 37.5% of Kaggle 31B tasks end at the 28-call cap, 12.8 s per
+  call on finished tasks). One more call on the tasks that are not call-capped is about +8 s per task, about
+  **10.3-10.4 h**; with 29 calls (below) about **10.4-10.5 h**. A timeout scores zero (submission 2).
+
+## 4b. A 29-call copy of the 31B tree (`harness-eng/trees/31b-kf-vend-k8c29/`, added 2026-11-29)
+
+- Same tree with `max_tool_calls` 28 -> 29 and the prompt's budget line to match, so the solver keeps 28 calls of
+  work after the stand-in command. Zip: 4 members, 3,483 bytes, sha256
+  `544c4f787c73129f5846a03ddaf3ef086feeeabd20ee6dbe270d90e52aa0f07e`; `validate_directory` OK.
+- Why: on the cluster the stand-in tree hits the call cap in 25.6% of tasks against 23.7% for the control (316 and
+  632 task-draws); on Kaggle, where the call cap binds far more often, the lost call costs more.
+- **Not run anywhere.** A cluster run would not test it (the cluster seldom reaches the call cap first). It is the
+  measured tree with one budget number changed, so treat it as an override, recorded as such.
 - E4B: no added wall (148 s against 155 s per task on the cluster); H-004's projection of about 4.4-4.9 h on L4x4 holds.
 
 ## 5. Suggested order (the user approves each)
 
-1. **31B `31b-kf-vend-k8` first**: the largest possible gain, and at most a small loss within noise if the scorer
-   has the modules. Accept or reject the 10.9 h projection explicitly.
+1. **31B first**: the largest possible gain, and at most a small loss within noise if the scorer has the modules.
+   `31b-kf-vend-k8` is the measured tree; `31b-kf-vend-k8c29` returns the call the command takes (section 4b).
+   Accept the time projection (section 4) explicitly.
 2. **E4B `e4b-r057-vend` next** (instead of H-004's `e4b-r041-retry-check`; it contains it).
 3. H-005 (L4 parallel-stream speed) is no longer needed: R-052 at eight draws gave +0.50 (−1.75..+2.62), not kept.
 
