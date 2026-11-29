@@ -24,4 +24,11 @@ Module-level names are known better than parameters.
 
 ## 31B
 
-Job 68331 (3 GPUs) is held behind the evaluation queue; result appended here.
+Job 68331, completed 2026-11-28.
+
+- **All libraries (50): EXIST 0.84 (n=1,363), PARAM 0.81 (n=827).** Same items as the E4B (seed 1).
+- Median per-library mean of the two scores: 0.84 (E4B 0.69). Libraries below 0.6: 2 (E4B 12); below 0.5: 1 (E4B 7).
+
+**Reading.** The 31B is wrong on about one item in six with the options shown, the E4B on about one in three, and
+the E4B's errors concentrate in a dozen libraries. Missing library knowledge is a larger share of the E4B's
+failures than of the 31B's; a lookup of the real signature (an introspection command) is worth more to the E4B.
