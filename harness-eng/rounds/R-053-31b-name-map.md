@@ -32,3 +32,19 @@ three parts before submitting). Validator: the two known errors only.
 ## Note (2026-11-28): draw 4 job replaced before it started
 
 Job 68335 (d4) could never start: it excluded pleiades-0-23 from its original submission and was later pinned to that same node by mistake. It ran no task. It is replaced by job 68811 with the same arguments and no node settings.
+
+## Results (2026-11-28): draws d1..d4, jobs 68332-68334 and 68811
+
+| | d1 | d2 | d3 | d4 | mean |
+|---|---|---|---|---|---|
+| Solved | 27 | 28 | 27 | 30 | 28.00 |
+| Empty patches | 14 | 22 | 15 | 11 | 15.5 |
+| Mean task wall, s | 402 | 410 | 402 | 402 | 404 |
+
+Readings as written:
+
+- **Reading 1:** all four draws served 79 tasks.
+- **Reading 2, d1 kill gate:** 14 empty patches (limit 25), mean wall 402 s (limit 452 s). Not killed.
+- **Reading 3, decision:** against kfctl x8 (30.38): −2.38, 90% interval −5.50 to +0.75. Below the +1.0 extension
+  line, and below the −1.5 harm line: **not kept, harm flag raised**. Wall ratio 404 / 385.6 = 1.05.
+- **Reading 4, mechanism:** not extracted; the decision does not depend on it.

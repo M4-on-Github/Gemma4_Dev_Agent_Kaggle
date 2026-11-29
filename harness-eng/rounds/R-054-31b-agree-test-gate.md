@@ -58,3 +58,32 @@ were cancelled at 52-57 of 79 tasks; partial counts (0-4 solves, 52-54 tasks at 
 slow pace) were seen in the diagnosis and are void. Rerun: same tree and cohort, `--concurrency 1`, run ids
 `R-054-31b-gate-r1..r4`, job time limit 15 h. Readings apply to r1..r4 as written, with R-052 r1..r4 as the
 comparison arm.
+
+## Results (2026-11-28): draws r1..r4, jobs 68548-68551
+
+79 tasks per draw, `--concurrency 1`. Job 68550 (r3) ended OUT_OF_MEMORY after all 79 tasks were graded, as in
+R-052's r2 and r4.
+
+| | r1 | r2 | r3 | r4 | mean | R-052 r1..r4 |
+|---|---|---|---|---|---|---|
+| Solved | 27 | 32 | 27 | 25 | 27.75 | 32.00 |
+| Empty patches | 1 | 1 | 0 | 1 | 0.75 | |
+| Mean task wall, s | 493 | 510 | 492 | 512 | 502 | 485 |
+| Finish runs ending FINAL (agreement) | 31 | 27 | 26 | 23 | 26.75 | 36.25 |
+| Tasks with a `submit_patch` | 65 | 64 | 63 | 61 | 63.25 | 65.25 |
+
+Readings as written:
+
+- **Reading 2, r1 kill gate:** 1 empty patch (limit 25); 1 task with a submit graded on an emptied tree (limit 3,
+  as read under the logged deviation; 10 more emptied-tree tasks had no submit, R-052 r1 had 15). Not killed.
+- **Reading 3, decision:** against kfctl x8 (30.38): −2.62, 90% interval −5.25 to −0.25, below the +1.5 extension
+  line: not extended. Against R-052 r1..r4 on the 78 tasks both graded: −4.25 (−6.75 to −2.00), below the +0.5
+  keep line: **the gate is not kept**; the interval lies wholly below zero, so the gate harms the layout.
+- **Reading 4, mechanism (partly measured):** agreement endings fell by about a quarter (26.75 against 36.25) and
+  submits slightly; first finish times are unchanged (median 249-285 s against 259-269 s). Flag counts and
+  test-run tool time per task were not extracted; the score reading does not depend on them.
+
+The likely route of the harm: a flagged attempt is not saved for agreement, so fewer tasks reach a FINAL patch
+before the cap, and the related-test signal flags good attempts often enough to cost more than it filters. R-055
+(E4B) and the R-047 test gate ended the same way; a gate on tests the agent picks itself has now failed three times
+on two models.
