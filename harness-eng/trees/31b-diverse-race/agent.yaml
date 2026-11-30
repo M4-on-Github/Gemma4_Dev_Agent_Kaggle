@@ -1,0 +1,11 @@
+name: swe_agent
+# Diverse race: three solvers with DIFFERENT strategies in parallel git worktrees.
+# Solver A: edit-first (aggressive, minimal reading — targets never-edit failures)
+# Solver B: graph-guided (uses get_code_neighbors — targets partial-fix and wrong-file)
+# Solver C: careful (the proven base approach — the safety net)
+# First runner to get a non-empty patch copies it to /workspace and submits.
+agent_class: ParallelAgent
+sub_agents:
+  - config_path: runner_a.yaml
+  - config_path: runner_b.yaml
+  - config_path: runner_c.yaml

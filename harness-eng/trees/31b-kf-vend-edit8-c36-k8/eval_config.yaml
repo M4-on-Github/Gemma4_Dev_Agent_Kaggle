@@ -1,0 +1,5 @@
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 36
+  max_time_minutes: 8  # Kaggle cap; upload copy of trees/31b-kf-vend-edit8-c36 (cluster ran 9.9 as the Kaggle-faithful stand-in)
+  max_turns: 80
