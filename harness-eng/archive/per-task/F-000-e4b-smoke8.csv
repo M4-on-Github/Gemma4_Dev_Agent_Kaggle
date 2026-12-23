@@ -1,0 +1,9 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+F-000-e4b-smoke8,fastapi_14301,fastapi/fastapi,True,SUCCESS,31.9,32.0,0.0,7,5,28,8.0,1,0,636,0,6f0139e30f4145ee,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_fastapi_14301.json
+F-000-e4b-smoke8,fastapi_14448,fastapi/fastapi,False,SUCCESS,48.7,48.7,0.0,7,4,28,8.0,1,0,885,1,f4ff057072a41e50,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_fastapi_14448.json
+F-000-e4b-smoke8,fastapi_14605,fastapi/fastapi,False,SUCCESS,46.2,46.3,0.0,14,8,28,8.0,1,0,2742,2,775afd0f693620d2,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_fastapi_14605.json
+F-000-e4b-smoke8,httpx_3672,encode/httpx,False,SUCCESS,48.6,48.7,0.0,12,10,28,8.0,1,0,1114,2,632e3a690d90bff0,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_httpx_3672.json
+F-000-e4b-smoke8,requests_7205,psf/requests,False,SUCCESS,31.4,31.4,0.0,6,4,28,8.0,1,0,919,1,5ea6b60470e9d17e,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_requests_7205.json
+F-000-e4b-smoke8,requests_7309,psf/requests,True,SUCCESS,28.0,28.0,0.0,12,9,28,8.0,1,0,529,0,c39457d64f7c4907,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_requests_7309.json
+F-000-e4b-smoke8,rich_3006,Textualize/rich,True,SUCCESS,21.2,21.2,0.0,6,4,28,8.0,1,0,558,0,f8697ed8c28325fa,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_rich_3006.json
+F-000-e4b-smoke8,rich_3468,Textualize/rich,False,SUCCESS,226.1,226.2,0.0,25,22,28,8.0,1,0,5158,1,57b9b6bbcd72427f,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/F-000-e4b-smoke8/official/traces/trace_rich_3468.json

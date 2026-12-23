@@ -1,0 +1,3354 @@
+[
+ {
+  "path": "experiments",
+  "bytes": 4073211,
+  "files": 650,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "notebooks",
+  "bytes": 2877982,
+  "files": 133,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "possible_solution",
+  "bytes": 2601176,
+  "files": 388,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/rounds",
+  "bytes": 682319,
+  "files": 76,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "research",
+  "bytes": 533993,
+  "files": 101,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "knowledge",
+  "bytes": 442935,
+  "files": 53,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/tools",
+  "bytes": 420330,
+  "files": 59,
+  "git": "mixed(tracked+untracked)",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "tools",
+  "bytes": 278956,
+  "files": 25,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": ".claude",
+  "bytes": 138498,
+  "files": 27,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "plan.md",
+  "bytes": 130747,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/inputs.sha256",
+  "bytes": 71710,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "submissions.md",
+  "bytes": 65035,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "release",
+  "bytes": 37982,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "tests",
+  "bytes": 37278,
+  "files": 8,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/tweaks.md",
+  "bytes": 36976,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/slurm",
+  "bytes": 36095,
+  "files": 10,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/skills_lib",
+  "bytes": 33655,
+  "files": 11,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "submission",
+  "bytes": 28543,
+  "files": 10,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/handoff",
+  "bytes": 27781,
+  "files": 7,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/final-week-plan.md",
+  "bytes": 21524,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "docs",
+  "bytes": 17505,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "paper",
+  "bytes": 17389,
+  "files": 4,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/runs-index.md",
+  "bytes": 17307,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/README.md",
+  "bytes": 14861,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "CLAUDE.md",
+  "bytes": 14375,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "scripts",
+  "bytes": 11790,
+  "files": 2,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "LICENSE",
+  "bytes": 11359,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/cohorts",
+  "bytes": 9185,
+  "files": 13,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/proposer",
+  "bytes": 8611,
+  "files": 2,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/framework.md",
+  "bytes": 6864,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/directions.md",
+  "bytes": 6716,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "README.md",
+  "bytes": 5953,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/lessons-e4b.md",
+  "bytes": 2904,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "approvals",
+  "bytes": 1132,
+  "files": 2,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": ".gitignore",
+  "bytes": 733,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "pyproject.toml",
+  "bytes": 677,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/lessons-31b.md",
+  "bytes": 603,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/inputs.archives.tsv",
+  "bytes": 588,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/.gitignore",
+  "bytes": 281,
+  "files": 1,
+  "git": "tracked",
+  "category": "code-doc",
+  "how_back": "in git"
+ },
+ {
+  "path": "harness-eng/data",
+  "bytes": 22416774056,
+  "files": 524,
+  "git": "ignored",
+  "category": "competition-data",
+  "how_back": "Kaggle competition download; re-download while the page serves it"
+ },
+ {
+  "path": "harness-eng/env/taskenvs",
+  "bytes": 2460826225,
+  "files": -1,
+  "git": "ignored",
+  "category": "competition-data",
+  "how_back": "built from the competition download (build_task_envs)"
+ },
+ {
+  "path": "harness-eng/env/taskenvs-nosnap",
+  "bytes": 1638720,
+  "files": -1,
+  "git": "ignored",
+  "category": "competition-data",
+  "how_back": "built from the competition download (build_task_envs)"
+ },
+ {
+  "path": "Harness_sq.pdf",
+  "bytes": 8101889,
+  "files": 1,
+  "git": "untracked",
+  "category": "kept-out",
+  "how_back": "your rule: stays uncommitted"
+ },
+ {
+  "path": "harness-eng/runs/R-052",
+  "bytes": 8608500169,
+  "files": 4545,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-054",
+  "bytes": 6310260905,
+  "files": 2678,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "/data/USER/gemma4-lora/adapters",
+  "bytes": 6229824426,
+  "files": 226,
+  "git": "outside-repo",
+  "category": "our-output",
+  "how_back": "irreplaceable: adapters, training rows, probe results"
+ },
+ {
+  "path": "harness-eng/runs/R-045",
+  "bytes": 3649680142,
+  "files": 3430,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-043",
+  "bytes": 2318617518,
+  "files": 3332,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "/data/USER/gemma4-lora/data",
+  "bytes": 1464199537,
+  "files": 26,
+  "git": "outside-repo",
+  "category": "our-output",
+  "how_back": "irreplaceable: adapters, training rows, probe results"
+ },
+ {
+  "path": "harness-eng/runs/R-048",
+  "bytes": 1433158582,
+  "files": 1680,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-046",
+  "bytes": 1410049655,
+  "files": 1652,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/adapters",
+  "bytes": 1329452663,
+  "files": 50,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: LoRA adapters (retrainable only at GPU cost)"
+ },
+ {
+  "path": "harness-eng/runs/R-026",
+  "bytes": 665917468,
+  "files": 3786,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/logs",
+  "bytes": 516914476,
+  "files": 868,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: SLURM logs"
+ },
+ {
+  "path": "harness-eng/runs/R-033",
+  "bytes": 460677830,
+  "files": 9744,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-021",
+  "bytes": 421313156,
+  "files": 10124,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-024",
+  "bytes": 404475023,
+  "files": 9720,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-013",
+  "bytes": 315990807,
+  "files": 60,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-037",
+  "bytes": 279218863,
+  "files": 6416,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-31b-s31-d1",
+  "bytes": 257314511,
+  "files": 403,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009c-31b-s31c-d1",
+  "bytes": 254504924,
+  "files": 403,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-005-31b-l5-d1",
+  "bytes": 252684265,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d1",
+  "bytes": 252366259,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d6",
+  "bytes": 246092720,
+  "files": 31,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d2",
+  "bytes": 246005728,
+  "files": 27,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d7",
+  "bytes": 245973496,
+  "files": 31,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d3",
+  "bytes": 245963408,
+  "files": 31,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d8",
+  "bytes": 245914378,
+  "files": 27,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d5",
+  "bytes": 245797042,
+  "files": 27,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-006-31b-l6-d4",
+  "bytes": 245791465,
+  "files": 27,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-006-31b-l6-smoke",
+  "bytes": 245396328,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-005-31b-l5-smoke",
+  "bytes": 245388527,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-31b-s31-smoke",
+  "bytes": 245334168,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009c-31b-s31c-smoke",
+  "bytes": 245151219,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-s31",
+  "bytes": 244986763,
+  "files": 6,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-s31c",
+  "bytes": 244986740,
+  "files": 6,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/R-041",
+  "bytes": 243713568,
+  "files": 4872,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-011",
+  "bytes": 240378123,
+  "files": 7242,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-009",
+  "bytes": 214842300,
+  "files": 7218,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-055",
+  "bytes": 203173362,
+  "files": 3675,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-049",
+  "bytes": 195449983,
+  "files": 348,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-044",
+  "bytes": 164049094,
+  "files": 130,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-039",
+  "bytes": 158501763,
+  "files": 2855,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-029",
+  "bytes": 153563699,
+  "files": 2956,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/kaggle",
+  "bytes": 148148304,
+  "files": 4706,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-030",
+  "bytes": 143496684,
+  "files": 2547,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-038",
+  "bytes": 140523130,
+  "files": 3208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-050",
+  "bytes": 139340101,
+  "files": 3208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-023",
+  "bytes": 132795379,
+  "files": 3256,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-040",
+  "bytes": 125740783,
+  "files": 2184,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-017",
+  "bytes": 112509606,
+  "files": 3232,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-e4b-s9-d2",
+  "bytes": 100184732,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-e4b-s9-d3",
+  "bytes": 98441268,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-e4b-s9-d1",
+  "bytes": 95917060,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-e4b-s9-d4",
+  "bytes": 95701395,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009b-e4b-s9b-d1",
+  "bytes": 94707438,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-016",
+  "bytes": 94589323,
+  "files": 1962,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009c-e4b-s9c-d1",
+  "bytes": 92346845,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/_invalid_R-059",
+  "bytes": 91614802,
+  "files": 1211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-057",
+  "bytes": 89934353,
+  "files": 1655,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-001",
+  "bytes": 86963681,
+  "files": 2582,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-018",
+  "bytes": 86811209,
+  "files": 2312,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d2",
+  "bytes": 86376388,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-058",
+  "bytes": 86185704,
+  "files": 1632,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d7",
+  "bytes": 86068647,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d1",
+  "bytes": 85167336,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d8",
+  "bytes": 85031027,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d3",
+  "bytes": 84823018,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d2",
+  "bytes": 84455840,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d4",
+  "bytes": 84442082,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d5",
+  "bytes": 84404457,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1-tu127-d6",
+  "bytes": 84210394,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d8",
+  "bytes": 83684446,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d5",
+  "bytes": 83371601,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-007-e4b-a2-tu127-d1",
+  "bytes": 83102223,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d7",
+  "bytes": 82992350,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d6",
+  "bytes": 82910496,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d1",
+  "bytes": 82845313,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d3",
+  "bytes": 82823666,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-a1e1-tu127-d4",
+  "bytes": 82227746,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d6",
+  "bytes": 79484527,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d7",
+  "bytes": 79375770,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d7",
+  "bytes": 79145680,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d3",
+  "bytes": 78885088,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d8",
+  "bytes": 78823240,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-022",
+  "bytes": 78760770,
+  "files": 1762,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d8",
+  "bytes": 78665485,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-051",
+  "bytes": 78615555,
+  "files": 1624,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d1",
+  "bytes": 78609524,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d2",
+  "bytes": 78550529,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d4",
+  "bytes": 78512087,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8a-ada-d2",
+  "bytes": 78499754,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d1r",
+  "bytes": 78384681,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d3",
+  "bytes": 78246135,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d2",
+  "bytes": 78050941,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d4",
+  "bytes": 77827567,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-003",
+  "bytes": 77764068,
+  "files": 2574,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8e1-ada-d5",
+  "bytes": 77744725,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d5",
+  "bytes": 77661285,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d6",
+  "bytes": 77543108,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8a-ada-d1",
+  "bytes": 76969362,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d1",
+  "bytes": 75893276,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d3",
+  "bytes": 75785445,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d2",
+  "bytes": 75777644,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d4",
+  "bytes": 75412246,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d7",
+  "bytes": 75390134,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d8",
+  "bytes": 75385484,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d6",
+  "bytes": 75365725,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-003-e4b-full0-tu127-d5",
+  "bytes": 75179775,
+  "files": 208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009b-e4b-s9b-d2",
+  "bytes": 73960382,
+  "files": 68,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-056",
+  "bytes": 73619805,
+  "files": 1620,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-036",
+  "bytes": 73013308,
+  "files": 2023,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-008",
+  "bytes": 72943369,
+  "files": 2094,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-l8-ada-d1",
+  "bytes": 72818716,
+  "files": 213,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-053",
+  "bytes": 71484544,
+  "files": 1604,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-032",
+  "bytes": 71104098,
+  "files": 1710,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-e4b-a2-smoke",
+  "bytes": 70927860,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009c-e4b-s9c-smoke",
+  "bytes": 70845256,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009-e4b-s9-smoke",
+  "bytes": 70764354,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-e4b-a1-smoke",
+  "bytes": 70667513,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-003-e4b-a1e1-smoke",
+  "bytes": 70588793,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-003-e4b-a1-smoke",
+  "bytes": 70476248,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-a2-smoke",
+  "bytes": 70439466,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-009b-e4b-s9b-smoke",
+  "bytes": 70336994,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-l8-smoke",
+  "bytes": 70048919,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-a1",
+  "bytes": 69854442,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-a2",
+  "bytes": 69854442,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-l8e1",
+  "bytes": 69854404,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/L-009b-e4b-s9b-d3",
+  "bytes": 69848088,
+  "files": 11,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-s9b",
+  "bytes": 69848048,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-s9",
+  "bytes": 69848011,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-s9c",
+  "bytes": 69847998,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/R-034",
+  "bytes": 67441675,
+  "files": 2250,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-027",
+  "bytes": 65223692,
+  "files": 1726,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-000",
+  "bytes": 61491429,
+  "files": 1801,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-014",
+  "bytes": 55250204,
+  "files": 1208,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-042",
+  "bytes": 54719755,
+  "files": 449,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-047",
+  "bytes": 53686725,
+  "files": 86,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-004",
+  "bytes": 45172700,
+  "files": 1716,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-007",
+  "bytes": 37220424,
+  "files": 1203,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-060",
+  "bytes": 33330903,
+  "files": 802,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-015",
+  "bytes": 32280416,
+  "files": 802,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-002",
+  "bytes": 27460072,
+  "files": 862,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-006",
+  "bytes": 27404284,
+  "files": 858,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/_analysis",
+  "bytes": 17608725,
+  "files": 5,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-010-e4b-c04a25-d1",
+  "bytes": 17306685,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-010-e4b-c04a50-d1",
+  "bytes": 15108247,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-010-e4b-c04-d1",
+  "bytes": 12354429,
+  "files": 408,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d1",
+  "bytes": 11973017,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d2r",
+  "bytes": 11578569,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d4r",
+  "bytes": 11210721,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d4",
+  "bytes": 11091344,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d7",
+  "bytes": 10987924,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d6",
+  "bytes": 10795172,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d8",
+  "bytes": 10690660,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d5r",
+  "bytes": 10604646,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d5",
+  "bytes": 10197813,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d7r",
+  "bytes": 10141405,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d2",
+  "bytes": 9993791,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d6r",
+  "bytes": 9951280,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d3r",
+  "bytes": 9621303,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d8r",
+  "bytes": 9504365,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d3",
+  "bytes": 9253336,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-008-e4b-ctl-ada-d1r",
+  "bytes": 8546105,
+  "files": 211,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/_desk",
+  "bytes": 4229018,
+  "files": 1744,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-runnottrace-s2",
+  "bytes": 4069010,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-31b-base-te-s1",
+  "bytes": 3892908,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-editfirst-s2",
+  "bytes": 3874582,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-011-31b-temp06-s1",
+  "bytes": 3824403,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-000-31b-base-s1",
+  "bytes": 3823227,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-31b-base-te-s2",
+  "bytes": 3784581,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-editargs-s1",
+  "bytes": 3743891,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-out2048-s2",
+  "bytes": 3737804,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-editargs-s2",
+  "bytes": 3735044,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-011-31b-boundedout-s1",
+  "bytes": 3720025,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-editfirst-s1",
+  "bytes": 3697883,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-000-31b-base-s2",
+  "bytes": 3697396,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-runnottrace-s1",
+  "bytes": 3650580,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-011-31b-temp06-s2",
+  "bytes": 3597566,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-004-31b-out2048-s1",
+  "bytes": 3429437,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-011-31b-boundedout-s2",
+  "bytes": 3373580,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-think2048-s2",
+  "bytes": 3237119,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-base-te2-s3",
+  "bytes": 3195537,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-000-e4b-base-s1",
+  "bytes": 3195421,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-000-e4b-base-s3",
+  "bytes": 3104334,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-pagedread-s2",
+  "bytes": 3066710,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-pinissue-s2",
+  "bytes": 2980416,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-locator-s1",
+  "bytes": 2954798,
+  "files": 109,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-locator-s2",
+  "bytes": 2915471,
+  "files": 109,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-base-te2-s1",
+  "bytes": 2883627,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-pagedread-s1",
+  "bytes": 2807308,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-005-e4b-twosearch-s1",
+  "bytes": 2803894,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-think2048-s1",
+  "bytes": 2797033,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-005-e4b-twosearch-s2",
+  "bytes": 2789238,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-005-e4b-filerank-s1",
+  "bytes": 2699251,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-pagedread-s3",
+  "bytes": 2684218,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-000-e4b-base-s2",
+  "bytes": 2589477,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-base-te-s2",
+  "bytes": 2585174,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-pinissue-s1",
+  "bytes": 2534025,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-005-e4b-filerank-s2",
+  "bytes": 2530832,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-base-te2-s2",
+  "bytes": 2332228,
+  "files": 106,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-002-gold-py313",
+  "bytes": 2071879,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-000-gold-all",
+  "bytes": 2064246,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-001-gold-all-shims",
+  "bytes": 2035278,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-003-gold-py313-taskenvs",
+  "bytes": 2016928,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-base-te-s1",
+  "bytes": 1986740,
+  "files": 70,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-021-e4b-retry-smoke",
+  "bytes": 1947808,
+  "files": 51,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-020-e4b-retry-smoke",
+  "bytes": 1832145,
+  "files": 29,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/F-000-31b-smoke8",
+  "bytes": 1429655,
+  "files": 46,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/F-000-e4b-smoke8",
+  "bytes": 1210525,
+  "files": 46,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/R-020",
+  "bytes": 1174984,
+  "files": 199,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-029-synr-smoke",
+  "bytes": 995542,
+  "files": 21,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-029-syns-smoke",
+  "bytes": 852220,
+  "files": 21,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-020b-e4b-retry-smoke",
+  "bytes": 790169,
+  "files": 31,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-034-e4b-lineonly-smoke",
+  "bytes": 660946,
+  "files": 24,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-039-31b-kfmap-smoke",
+  "bytes": 660368,
+  "files": 27,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-040-31b-kfmap2-smoke",
+  "bytes": 592001,
+  "files": 29,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-030-synb-smoke",
+  "bytes": 498213,
+  "files": 21,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-31b-lineedit-smoke",
+  "bytes": 474802,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-027-e4b-loc10-smoke",
+  "bytes": 471850,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-039-31b-kfmaplite-smoke",
+  "bytes": 466978,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-015-31b-example-smoke",
+  "bytes": 457380,
+  "files": 16,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-014-e4b-applier-smoke",
+  "bytes": 452795,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-e4b-hint-smoke",
+  "bytes": 438862,
+  "files": 21,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-027-e4b-loc5-smoke",
+  "bytes": 426370,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-034-31b-lineonly-smoke",
+  "bytes": 415041,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-014-31b-scout-smoke",
+  "bytes": 411129,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-e4b-outline-smoke",
+  "bytes": 391996,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-31b-outline-smoke",
+  "bytes": 374549,
+  "files": 18,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-011-e4b-reviewer-smoke",
+  "bytes": 366113,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-020-e4b-ctl-smoke",
+  "bytes": 354854,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-016-31b-nocompact-smoke",
+  "bytes": 350107,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-003-empty-py313-taskenvs",
+  "bytes": 336446,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-026-e4b-budget-smoke",
+  "bytes": 327105,
+  "files": 21,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-001-empty-all-shims",
+  "bytes": 321640,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-000-empty-all",
+  "bytes": 314286,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-017-e4b-nocompact-smoke",
+  "bytes": 313956,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-041-e4b-rcheck-smoke",
+  "bytes": 311314,
+  "files": 21,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/C-002-empty-py313",
+  "bytes": 310138,
+  "files": 393,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-009-e4b-turing-smoke",
+  "bytes": 305491,
+  "files": 16,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-018-e4b-retry-smoke",
+  "bytes": 303968,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-te-smoke",
+  "bytes": 264544,
+  "files": 16,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-locator-smoke",
+  "bytes": 240245,
+  "files": 19,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-007-e4b-pinissue-smoke",
+  "bytes": 228534,
+  "files": 16,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/L-010-e4b-c04-smoke",
+  "bytes": 160139,
+  "files": 23,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-map2",
+  "bytes": 75893,
+  "files": 17,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-map2",
+  "bytes": 75786,
+  "files": 17,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/C-005-gold-pkgres",
+  "bytes": 68210,
+  "files": 36,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-map",
+  "bytes": 68014,
+  "files": 15,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-map",
+  "bytes": 67914,
+  "files": 15,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-maplite",
+  "bytes": 64888,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-maplite",
+  "bytes": 64788,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-wsp-c04a25",
+  "bytes": 33984,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-wsp-c04a50",
+  "bytes": 33984,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-wsp-c04",
+  "bytes": 33956,
+  "files": 11,
+  "git": "mixed(ignored+tracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/C-005-empty-pkgres",
+  "bytes": 30856,
+  "files": 36,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-agree-gate",
+  "bytes": 27069,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-agree",
+  "bytes": 24774,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-race3h",
+  "bytes": 23285,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-race3w",
+  "bytes": 23141,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-lineonly",
+  "bytes": 22645,
+  "files": 12,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-race3v",
+  "bytes": 22100,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-race3d",
+  "bytes": 21464,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-race3r",
+  "bytes": 21341,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-race3",
+  "bytes": 20720,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-race3n",
+  "bytes": 20589,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-race3",
+  "bytes": 20567,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-loc10",
+  "bytes": 19543,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-loc5",
+  "bytes": 19541,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-outline",
+  "bytes": 18625,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-synb-retry",
+  "bytes": 16925,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-syn-retry",
+  "bytes": 15857,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-diverse-race",
+  "bytes": 15295,
+  "files": 16,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-l8",
+  "bytes": 14559,
+  "files": 10,
+  "git": "mixed(tracked+untracked)",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-syn-solver",
+  "bytes": 14223,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-budget",
+  "bytes": 14222,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-sw-hint",
+  "bytes": 14123,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-retry-t03",
+  "bytes": 14078,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-retry-t06",
+  "bytes": 14078,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r022-retry-4p5",
+  "bytes": 14005,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r020-retry",
+  "bytes": 13854,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-lineonly",
+  "bytes": 12399,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r019-bestof",
+  "bytes": 12395,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-sw-lineedit",
+  "bytes": 12294,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r058-vend2",
+  "bytes": 10384,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r057-vend-fp",
+  "bytes": 10319,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-vend-5retry",
+  "bytes": 10227,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r057-vend",
+  "bytes": 10061,
+  "files": 11,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "/data/USER/gemma4-lora/probe",
+  "bytes": 9762,
+  "files": 2,
+  "git": "outside-repo",
+  "category": "our-output",
+  "how_back": "irreplaceable: adapters, training rows, probe results"
+ },
+ {
+  "path": "harness-eng/trees/e4b-gate2",
+  "bytes": 8663,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/C-004-gold-requests_6592",
+  "bytes": 8481,
+  "files": 9,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/e4b-gate",
+  "bytes": 8473,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-sw-outline",
+  "bytes": 8366,
+  "files": 6,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-near",
+  "bytes": 7851,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r011-reviewer",
+  "bytes": 7667,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/C-004-empty-requests_6592",
+  "bytes": 7524,
+  "files": 9,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r041-retry-check",
+  "bytes": 7508,
+  "files": 9,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r018-retry",
+  "bytes": 6921,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r022-ctl-4p5",
+  "bytes": 6815,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r020-ctl",
+  "bytes": 6666,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r014-scout",
+  "bytes": 6660,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r007-locator",
+  "bytes": 6415,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-proc",
+  "bytes": 6412,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r014-applier",
+  "bytes": 6391,
+  "files": 6,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-graph",
+  "bytes": 6270,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-k8c29",
+  "bytes": 6133,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r017-nocompact",
+  "bytes": 6127,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-edit8-c36",
+  "bytes": 6037,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r016-nocompact",
+  "bytes": 6033,
+  "files": 7,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-fp",
+  "bytes": 5973,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-edit8",
+  "bytes": 5950,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-edit8-c36-k8",
+  "bytes": 5933,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-edit8-k8",
+  "bytes": 5929,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend-k8",
+  "bytes": 5864,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-vend",
+  "bytes": 5694,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r015-example",
+  "bytes": 4783,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r002-editfix",
+  "bytes": 4460,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-graph",
+  "bytes": 4440,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r006-sweep-calls40",
+  "bytes": 4413,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r001-sweep",
+  "bytes": 4371,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-names",
+  "bytes": 4274,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r011-boundedout",
+  "bytes": 4157,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r001-sweep",
+  "bytes": 4144,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r007-pagedread",
+  "bytes": 4126,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r005-filerank",
+  "bytes": 4105,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r004-nothoughts",
+  "bytes": 4093,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r011-temp06",
+  "bytes": 4065,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r007-pinissue",
+  "bytes": 4048,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "/data/USER/gemma4-lora/schema",
+  "bytes": 4041,
+  "files": 1,
+  "git": "outside-repo",
+  "category": "our-output",
+  "how_back": "irreplaceable: adapters, training rows, probe results"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r005-twosearch",
+  "bytes": 4020,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r004-editfirst",
+  "bytes": 3964,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r004-editargs",
+  "bytes": 3943,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r007-think2048",
+  "bytes": 3915,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r003-temp03",
+  "bytes": 3901,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r001-calls40",
+  "bytes": 3899,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-t02",
+  "bytes": 3885,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/S-008-e4b-base-te-s3",
+  "bytes": 3881,
+  "files": 4,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/S-009-e4b-turing-s1",
+  "bytes": 3881,
+  "files": 4,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/_failed_S-009-e4b-turing-smoke-59472",
+  "bytes": 3881,
+  "files": 4,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/runs/_failed_S-009-e4b-turing-smoke-59473",
+  "bytes": 3881,
+  "files": 4,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/e4b-base",
+  "bytes": 3857,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r004-runnottrace",
+  "bytes": 3839,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-c34",
+  "bytes": 3819,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-c34t7",
+  "bytes": 3813,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r004-syntaxcheck",
+  "bytes": 3806,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r003-inline-scratch",
+  "bytes": 3787,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-t02",
+  "bytes": 3760,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-kf-ctl",
+  "bytes": 3755,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r003-nothoughts",
+  "bytes": 3735,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r002-think1024",
+  "bytes": 3676,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r001-calls40",
+  "bytes": 3672,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-base",
+  "bytes": 3630,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/31b-r004-out2048",
+  "bytes": 3630,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/trees/e4b-r003-short",
+  "bytes": 1891,
+  "files": 4,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/runs/_cohorts",
+  "bytes": 1679,
+  "files": 11,
+  "git": "ignored",
+  "category": "our-output",
+  "how_back": "irreplaceable: run results, traces, patches, adapter copies"
+ },
+ {
+  "path": "harness-eng/trees/SOURCES.md",
+  "bytes": 436,
+  "files": 1,
+  "git": "tracked",
+  "category": "our-output",
+  "how_back": "tracked configs in git; adapter weights ignored, irreplaceable"
+ },
+ {
+  "path": "harness-eng/models",
+  "bytes": 34843694660,
+  "files": 16,
+  "git": "ignored",
+  "category": "public-download",
+  "how_back": "public Gemma 4 QAT checkpoints; record revision + sha256"
+ },
+ {
+  "path": "harness-eng/wheelhouse",
+  "bytes": 880842644,
+  "files": 41,
+  "git": "ignored",
+  "category": "public-download",
+  "how_back": "public wheels; names + sha256 are enough"
+ },
+ {
+  "path": "harness-eng/env/harness.sif",
+  "bytes": 9473798144,
+  "files": 1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/base",
+  "bytes": 8222924803,
+  "files": -1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/cache",
+  "bytes": 1541112866,
+  "files": -1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/py313-scorer",
+  "bytes": 172278645,
+  "files": -1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/uvpython",
+  "bytes": 100892997,
+  "files": -1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/turing_patches",
+  "bytes": 40350,
+  "files": -1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/dist",
+  "bytes": 32881,
+  "files": 7,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "packer output; rebuilt bit-identical from the committed trees"
+ },
+ {
+  "path": "harness-eng/env/install_report.json",
+  "bytes": 3288,
+  "files": 1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/harness.sif.base.sha256",
+  "bytes": 65,
+  "files": 1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": "harness-eng/env/harness.sif.key.sha256",
+  "bytes": 65,
+  "files": 1,
+  "git": "ignored",
+  "category": "rebuildable",
+  "how_back": "Python envs / container, rebuilt from wheelhouse + recorded hashes"
+ },
+ {
+  "path": ".env",
+  "bytes": 56,
+  "files": 1,
+  "git": "ignored",
+  "category": "secret",
+  "how_back": "Kaggle token: keep it yourself or revoke it; never archived"
+ },
+ {
+  "path": "/home/USER/.claude/jobs/c1191118",
+  "bytes": 324597320,
+  "files": 3746,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "session scratch scripts; may belong to other projects"
+ },
+ {
+  "path": "/home/USER/.claude/projects/-home-USER-Gemma4-Dev-Agent-Kaggle",
+  "bytes": 79875364,
+  "files": 22,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "my memory + session transcripts (contain trace text)"
+ },
+ {
+  "path": "/home/USER/.claude/jobs/e8cf9706",
+  "bytes": 241280,
+  "files": 138,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "session scratch scripts; may belong to other projects"
+ },
+ {
+  "path": "/home/USER/.claude/jobs/329b12e3",
+  "bytes": 40501,
+  "files": 2,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "session scratch scripts; may belong to other projects"
+ },
+ {
+  "path": "/home/USER/.claude/projects/-home-USER-Gemma4-Dev-Agent-Kaggle/memory",
+  "bytes": 19854,
+  "files": 14,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "my memory + session transcripts (contain trace text)"
+ },
+ {
+  "path": "/home/USER/.claude/jobs/0c254aee",
+  "bytes": 882,
+  "files": 1,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "session scratch scripts; may belong to other projects"
+ },
+ {
+  "path": "/home/USER/.claude/jobs/8c486521",
+  "bytes": 800,
+  "files": 1,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "session scratch scripts; may belong to other projects"
+ },
+ {
+  "path": "/home/USER/.claude/jobs/pins.json",
+  "bytes": 2,
+  "files": 1,
+  "git": "outside-repo",
+  "category": "session-record",
+  "how_back": "session scratch scripts; may belong to other projects"
+ },
+ {
+  "path": "/data/USER/gemma4-31b-it-w4a16",
+  "bytes": 23297597505,
+  "files": 30,
+  "git": "outside-repo",
+  "category": "unclear",
+  "how_back": "dated 2026-07-20, before this project: probably another project"
+ },
+ {
+  "path": "/data/USER/gemma4_judge.sif",
+  "bytes": 8222924800,
+  "files": 1,
+  "git": "outside-repo",
+  "category": "unclear",
+  "how_back": "dated 2026-07-20, before this project: probably another project"
+ }
+]

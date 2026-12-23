@@ -1,5 +1,5 @@
 Bootstrap: localimage
-From: /home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/env/base/gemma4_judge.sif
+From: /path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/env/base/gemma4_judge.sif
 
 # The harness environment for harness-eng: the competition wheelhouse (swegemma, adk_submission,
 # adk_eval_core, google-adk, the patched vLLM 0.19.1) installed over a local base image, plus the
@@ -9,7 +9,7 @@ From: /home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/env/base/gemma4_judge.s
 #
 # Base: gemma4_judge.sif = vllm/vllm-openai:v0.24.0 (Ubuntu 22.04, Python 3.12.13, the Python the
 # Kaggle kernel runs) plus scipy, pandas, scikit-learn. slurm/build_env.sbatch copies it once from
-# /data/mmyatmau/gemma4_judge.sif into env/base/ so the build reads and writes only inside this
+# /path/to/data/gemma4_judge.sif into env/base/ so the build reads and writes only inside this
 # folder, and records its sha256 in env/harness.sif.base.sha256. Its own definition is
 # slurm/base_gemma4_judge.def (a copy of ~/Eval_CASTOR/containers/container_gemma4_judge.def).
 #

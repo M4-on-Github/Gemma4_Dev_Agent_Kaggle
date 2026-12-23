@@ -1,8 +1,8 @@
 """D1 (rounds/L-001): synthetic copy-exact edit samples from public code, with tool responses produced by the
 harness's own read_file / edit_file functions on a local workspace.
 
-  apptainer exec --bind /data/mmyatmau env/harness.sif python3 -I tools/lora/synth_edits.py \
-      --n 4000 --seed 1 --out /data/mmyatmau/gemma4-lora/data/d1/synth-s1.jsonl
+  apptainer exec --bind /path/to/data env/harness.sif python3 -I tools/lora/synth_edits.py \
+      --n 4000 --seed 1 --out /path/to/data/gemma4-lora/data/d1/synth-s1.jsonl
 
 Source code: the CPython standard library inside env/harness.sif (PSF License 2.0). Every file used is listed with
 its sha256 in <out>.sources.tsv. Stdout carries counts only.
@@ -240,8 +240,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--mix", default="plain:0.45,unique:0.2,recover_notfound:0.25,recover_multi:0.1")
     a = ap.parse_args()
-    if not os.path.abspath(a.out).startswith("/data/mmyatmau/gemma4-lora/"):
-        sys.exit("--out must be under /data/mmyatmau/gemma4-lora/")
+    if not os.path.abspath(a.out).startswith("/path/to/data/gemma4-lora/"):
+        sys.exit("--out must be under /path/to/data/gemma4-lora/")
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     rng = random.Random(a.seed)
     mix = [(k, float(v)) for k, v in (x.split(":") for x in a.mix.split(","))]

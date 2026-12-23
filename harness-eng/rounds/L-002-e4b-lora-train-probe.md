@@ -28,7 +28,7 @@ an Ada slot, and that is the user's call.
    the longest training row.
 2. **P2, load check, 2 GPUs** (`--device-map auto`). Runs only if P1 fails for memory.
 3. **P3, overfit sanity**: 64 D1 rows, 2 epochs, accumulation 1 (128 steps), lr 2e-4, on P1's or P2's GPU count.
-   Output goes under `/data/mmyatmau/gemma4-lora/adapters/L-002-p3/` and is never served.
+   Output goes under `/path/to/data/gemma4-lora/adapters/L-002-p3/` and is never served.
 
 Budget: under 1.5 GPU-h in total on Turing, none on Ada.
 
@@ -151,7 +151,7 @@ The decision for a failed reading 2 is "fix the trainer, re-run P3", but no bug 
 unchanged would tell nothing. P3b is a stricter test for a trainer bug: memorization.
 
 - **Setup.** The first 8 D1 rows after the seeded shuffle, 16 epochs, accumulation 1 (128 steps), lr 2e-4,
-  warmup 10. Otherwise the same as P3. Output goes to `/data/mmyatmau/gemma4-lora/adapters/L-002-p3b/` and is
+  warmup 10. Otherwise the same as P3. Output goes to `/path/to/data/gemma4-lora/adapters/L-002-p3b/` and is
   never served.
 - **Reading 2b.**
   - Passes if the mean of the last 16 steps is at most 0.25x the mean of the first 16, with no non-finite value.

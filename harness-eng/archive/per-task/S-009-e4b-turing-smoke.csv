@@ -1,0 +1,3 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+S-009-e4b-turing-smoke,fastapi_14301,fastapi/fastapi,True,SUCCESS,99.0,99.1,0.0,6,4,28,8.0,2,0,618,0,5508bafb349eecf2,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-009-e4b-turing-smoke/official/traces/trace_fastapi_14301.json
+S-009-e4b-turing-smoke,fastapi_14459,fastapi/fastapi,False,SUCCESS,329.0,329.0,0.0,18,15,28,8.0,2,0,516,1,c714570d82b6b37a,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-009-e4b-turing-smoke/official/traces/trace_fastapi_14459.json

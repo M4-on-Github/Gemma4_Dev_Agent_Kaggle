@@ -1,12 +1,12 @@
 """L-008 (2026-11-22): SFT rows from the `solve` sub-agent's own steps in retry-layout traces (trees/e4b-r020-retry and
 its one-solve control), checked against the solver's recorded prompt tokens.
 
-  apptainer exec --bind /data/mmyatmau env/harness.sif python3 -I tools/lora/solver_to_sft.py \
-      --tokenizer models/gemma-4-e4b-it-qat-w4a16-ct --tools /data/mmyatmau/gemma4-lora/schema/tools.json \
+  apptainer exec --bind /path/to/data env/harness.sif python3 -I tools/lora/solver_to_sft.py \
+      --tokenizer models/gemma-4-e4b-it-qat-w4a16-ct --tools /path/to/data/gemma4-lora/schema/tools.json \
       --system trees/e4b-r020-retry/prompts/solver.md --tasks cohorts/lfold-a.txt \
-      --out /data/mmyatmau/gemma4-lora/data/d5/<name>.jsonl runs/<run> [...]
+      --out /path/to/data/gemma4-lora/data/d5/<name>.jsonl runs/<run> [...]
 
-Rows hold task and trace text, so they are written only under /data/mmyatmau/gemma4-lora and never into git or a
+Rows hold task and trace text, so they are written only under /path/to/data/gemma4-lora and never into git or a
 release (plan.md:52). Stdout carries counts only.
 
 Per resolved task in the fold:
@@ -139,8 +139,8 @@ def main():
     p.add_argument("--tool-names", default="run_command,read_file,edit_file,write_file,get_status")
     p.add_argument("runs", nargs="+")
     a = p.parse_args()
-    if not os.path.abspath(a.out).startswith("/data/mmyatmau/gemma4-lora/"):
-        sys.exit("--out must be under /data/mmyatmau/gemma4-lora/ (trace text never goes into the repo)")
+    if not os.path.abspath(a.out).startswith("/path/to/data/gemma4-lora/"):
+        sys.exit("--out must be under /path/to/data/gemma4-lora/ (trace text never goes into the repo)")
     tok = AutoTokenizer.from_pretrained(a.tokenizer)
     alltools = json.load(open(a.tools))
     names = a.tool_names.split(",")

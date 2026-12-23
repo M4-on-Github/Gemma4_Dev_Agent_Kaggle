@@ -1,11 +1,11 @@
 """Convert resolved agent traces into chat-format SFT samples (D2 in rounds/L-001), checked against the served
 prompt length.
 
-  apptainer exec --bind /data/mmyatmau env/harness.sif python3 -I tools/lora/trace_to_sft.py \
-      --tokenizer models/gemma-4-31b-it-qat-w4a16-ct --tools /data/mmyatmau/gemma4-lora/schema/tools.json \
-      --tasks <fold file of instance ids> --out /data/mmyatmau/gemma4-lora/data/<name>.jsonl runs/<run> [...]
+  apptainer exec --bind /path/to/data env/harness.sif python3 -I tools/lora/trace_to_sft.py \
+      --tokenizer models/gemma-4-31b-it-qat-w4a16-ct --tools /path/to/data/gemma4-lora/schema/tools.json \
+      --tasks <fold file of instance ids> --out /path/to/data/gemma4-lora/data/<name>.jsonl runs/<run> [...]
 
-Output rows hold task, repo and trace text, so they are written only under /data/mmyatmau/gemma4-lora and never
+Output rows hold task, repo and trace text, so they are written only under /path/to/data/gemma4-lora and never
 into git or a release (plan.md:52). Stdout carries counts only.
 
 Per sample:
@@ -95,8 +95,8 @@ def main():
     p.add_argument("--tool-names", default="run_command,read_file,edit_file,write_file,get_status,submit_patch")
     p.add_argument("runs", nargs="+")
     a = p.parse_args()
-    if not os.path.abspath(a.out).startswith("/data/mmyatmau/gemma4-lora/"):
-        sys.exit("--out must be under /data/mmyatmau/gemma4-lora/ (trace text never goes into the repo)")
+    if not os.path.abspath(a.out).startswith("/path/to/data/gemma4-lora/"):
+        sys.exit("--out must be under /path/to/data/gemma4-lora/ (trace text never goes into the repo)")
     tok = AutoTokenizer.from_pretrained(a.tokenizer)
     alltools = json.load(open(a.tools))
     tools = [alltools[n] for n in a.tool_names.split(",")]

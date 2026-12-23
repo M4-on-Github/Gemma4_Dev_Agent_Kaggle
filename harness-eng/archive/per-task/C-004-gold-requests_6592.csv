@@ -1,0 +1,2 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+C-004-gold-requests_6592,requests_6592,psf/requests,True,SUCCESS,42.6,42.6,0.0,0,0,100,60.0,1,0,462,0,cdd80e7ebd2ec81d,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/C-004-gold-requests_6592/official/traces/trace_requests_6592.json

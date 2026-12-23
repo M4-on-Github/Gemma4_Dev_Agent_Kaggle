@@ -1,0 +1,3 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+S-008-e4b-te-smoke,fastapi_14301,fastapi/fastapi,False,SUCCESS,14.5,14.5,0.0,4,0,28,8.0,2,0,0,-1,,Agent completed execution without calling submit_patch.,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-008-e4b-te-smoke/official/traces/trace_fastapi_14301.json
+S-008-e4b-te-smoke,fastapi_14459,fastapi/fastapi,False,SUCCESS,93.0,93.1,0.0,18,16,28,8.0,2,0,462,1,fb28fe1cae7cb820,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-008-e4b-te-smoke/official/traces/trace_fastapi_14459.json

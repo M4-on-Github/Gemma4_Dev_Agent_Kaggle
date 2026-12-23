@@ -16,7 +16,7 @@ What it does, with no gradient step:
    share of stalled points whose next call is an edit (wanted up), the same share on early points (call index < 2
    of resolved rows; wanted flat), and the share with no parsable call (wanted flat).
 5. Every candidate is written as a served-format adapter (rank 1, alpha 1, only the edited modules).
-Stdout carries counts and scores only. Rows hold trace text and stay under /data/mmyatmau/gemma4-lora.
+Stdout carries counts and scores only. Rows hold trace text and stay under /path/to/data/gemma4-lora.
 """
 import argparse
 import collections

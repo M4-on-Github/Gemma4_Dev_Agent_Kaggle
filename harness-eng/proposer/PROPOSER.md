@@ -10,7 +10,7 @@ Propose exactly four edits to the current base tree of one model, for one round:
 two **process** edits (order of work, budgets, sampling, what the agent does when) and two
 **mechanics** edits (how it finds, edits or checks code). Write them; do not run them.
 
-## Inputs to read (all under `/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/`)
+## Inputs to read (all under `/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/`)
 
 - `README.md` sections "Screening ladder" and "Setup results"; `directions.md`; `tweaks.md`;
   `lessons-<model>.md`; every `rounds/R-*-<model>-*.md`.

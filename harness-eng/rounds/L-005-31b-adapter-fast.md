@@ -1,7 +1,7 @@
 # L-005: first 31B adapter, trained on the 31B's own fastest solves (pre-registration)
 
 Written 2026-11-21 (about 05:30Z), before any job of this round is submitted. Counts only; no trace content. The
-training data and the adapter live under `/data/mmyatmau/gemma4-lora/` and never enter git (plan.md:52).
+training data and the adapter live under `/path/to/data/gemma4-lora/` and never enter git (plan.md:52).
 
 ## Question
 
@@ -26,7 +26,7 @@ fold B, and does it do so without pushing the Kaggle projection over 11.0 h?
 - `tools/lora/select_fast.py --per-task 8 --max-calls 20` keeps only `complete` rows (ending at the first
   `submit_patch` response), drops the 6 no-thinking rows, drops rows with more than 20 LLM calls, then per task keeps
   the 8 with the fewest calls (ties by run name).
-- Output: `/data/mmyatmau/gemma4-lora/data/d2/31b-fast-lfold-a.jsonl`, sha256 prefix `0ae82f5ef8b624dc`.
+- Output: `/path/to/data/gemma4-lora/data/d2/31b-fast-lfold-a.jsonl`, sha256 prefix `0ae82f5ef8b624dc`.
   - 76 rows over 15 tasks; per task 1, 1, 2, 2, 2, 3, 3, 6, then 8 for seven tasks.
   - LLM calls per row: min 5, median 11, max 20.
   - Dropped: 114 not complete (94 compaction cuts, 16 nudge cuts, 4 other), 16 over 20 calls, 6 no-thinking, 42 over
@@ -39,10 +39,10 @@ fold B, and does it do so without pushing the Kaggle projection over 11.0 h?
 
 - `slurm/lora_train.sbatch` on one RTX 6000 Ada (`--constraint=RTX6000ADA --gpus=1 --cpus-per-task=4 --mem=128G
   --time 6:00:00`), `tools/lora/train_lora.py` with `--packed` (L-004).
-- `--model models/gemma-4-31b-it-qat-w4a16-ct --tools /data/mmyatmau/gemma4-lora/schema/tools.json
+- `--model models/gemma-4-31b-it-qat-w4a16-ct --tools /path/to/data/gemma4-lora/schema/tools.json
   --system-from-trace runs/R-014-31b-base-te-d5/traces/trace_fastapi_11355.json` (the 31B base system instruction, as
   in L-004) `--data .../31b-fast-lfold-a.jsonl --val-tasks 1 --max-len 16384 --rank 16 --alpha 32 --lr 1e-4
-  --epochs 2 --accum 2 --warmup 5 --seed 1 --out /data/mmyatmau/gemma4-lora/adapters/L-005-f1`.
+  --epochs 2 --accum 2 --warmup 5 --seed 1 --out /path/to/data/gemma4-lora/adapters/L-005-f1`.
 - Accumulation 2, not L-003's 8: 67 rows at 8 would give 8 optimizer steps per epoch, nearly all warmup. At 2 it is 34
   steps per epoch, 67 in all.
 - **Starts only after** L-004 P1c (chunk check) and P3b reading 2 (learns) pass. If either fails, nothing here runs.

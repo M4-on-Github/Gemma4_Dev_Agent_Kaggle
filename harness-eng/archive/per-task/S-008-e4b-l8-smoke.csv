@@ -1,0 +1,3 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+S-008-e4b-l8-smoke,fastapi_14301,fastapi/fastapi,True,SUCCESS,80.2,80.2,0.0,10,6,56,8.0,2,0,618,0,5508bafb349eecf2,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-008-e4b-l8-smoke/official/traces/trace_fastapi_14301.json
+S-008-e4b-l8-smoke,fastapi_14459,fastapi/fastapi,True,SUCCESS,81.9,82.0,0.0,10,6,56,8.0,2,0,498,0,603f3327245fd6e9,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-008-e4b-l8-smoke/official/traces/trace_fastapi_14459.json

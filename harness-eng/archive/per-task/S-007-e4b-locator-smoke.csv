@@ -1,0 +1,3 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+S-007-e4b-locator-smoke,fastapi_13537,fastapi/fastapi,False,SUCCESS,59.7,59.7,0.0,7,4,28,8.0,4,0,595,1,c09e2aa32b46ceb1,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-007-e4b-locator-smoke/official/traces/trace_fastapi_13537.json
+S-007-e4b-locator-smoke,fastapi_13920,fastapi/fastapi,False,SUCCESS,60.3,60.4,0.1,13,10,28,8.0,4,0,509,1,1a86cc2ee5a3fa99,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-007-e4b-locator-smoke/official/traces/trace_fastapi_13920.json

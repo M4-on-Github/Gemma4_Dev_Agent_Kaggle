@@ -6,7 +6,7 @@ text. The user's rulings that apply here (2026-11-20):
 - training data may be public, synthetic or ours, as long as every source is recorded;
 - making the data public is deferred ("we can worry later"), so trajectories stay out of git and any release
   meanwhile (plan.md:52);
-- large files go under `/data/mmyatmau/gemma4-lora/`, and a parent-weight download is allowed only if needed.
+- large files go under `/path/to/data/gemma4-lora/`, and a parent-weight download is allowed only if needed.
 
 ## 1. What our own trajectories can give
 
@@ -44,7 +44,7 @@ Every task result under `runs/`, split by the eval cohort `cdev2-79`:
   default ASCII-escaped dump, which differs in 41 of 1815 observations in R-008 d1. Re-serializing them closes
   part of the gap.
 - **`tools/lora/trace_to_sft.py` (D2 converter).** It writes chat-format samples under
-  `/data/mmyatmau/gemma4-lora/data/` only and prints counts only.
+  `/path/to/data/gemma4-lora/data/` only and prints counts only.
   - It keeps a resolved trace's faithful prefix: from the start up to the `submit_patch` response (`complete`), or
     cut before the first nudge or the first LLM call whose re-rendered prefix is more than 64 tokens from the
     recorded count. A recorded drop of more than 3000 tokens is labelled `compaction`, anything else `mismatch`.
@@ -79,9 +79,9 @@ Every task result under `runs/`, split by the eval cohort `cdev2-79`:
 - torch 2.10.0+cu128 and transformers 5.13.1 are in the image; peft is not (no install was asked for). A
   plain-torch LoRA (A/B matrices on the target linears, PEFT-format save) is enough. R-013's
   `make_lora_canary.py` already writes the PEFT layout the harness loads.
-- `/data/mmyatmau/gemma4-lora` is visible inside apptainer with no extra bind (1.6 TB free).
+- `/path/to/data/gemma4-lora` is visible inside apptainer with no extra bind (1.6 TB free).
 - `tools/lora/tool_schema.py` dumps the six tool declarations exactly as served to
-  `/data/mmyatmau/gemma4-lora/schema/tools.json`. It builds them through `swegemma.tools.create_tools`, then ADK
+  `/path/to/data/gemma4-lora/schema/tools.json`. It builds them through `swegemma.tools.create_tools`, then ADK
   `FunctionTool`, then the LiteLlm converter.
 - Tool responses reach the template as JSON strings and render as `response:<name>{value:<|"|>...<|"|>}`.
 
@@ -146,7 +146,7 @@ Every task result under `runs/`, split by the eval cohort `cdev2-79`:
 
   - **Samples per task are skewed:** min 3, median 13, max 29. The trainer caps samples per task.
   - The 6 samples from `R-003-31b-nothoughts` were made without thinking and are filtered out at training.
-- Output: `/data/mmyatmau/gemma4-lora/data/d2/31b-all-lfold-a.jsonl`, outside git.
+- Output: `/path/to/data/gemma4-lora/data/d2/31b-all-lfold-a.jsonl`, outside git.
 
 ### D1 case mix from the E4B base failures, and the generator (2026-11-20)
 
@@ -181,7 +181,7 @@ Every task result under `runs/`, split by the eval cohort `cdev2-79`:
   - Recovery samples carry one copy error that the harness's own matcher rejects as not-found, then the real
     error, a re-read and the exact copy. The failed call is marked `train: none` (context only).
   - The system prompt is the placeholder `{SYSTEM}`, filled by the trainer with the frozen config's prompt.
-- **First set: `/data/mmyatmau/gemma4-lora/data/d1/synth-s1.jsonl`** (seed 1, 4000 samples, 4645 tries, 271
+- **First set: `/path/to/data/gemma4-lora/data/d1/synth-s1.jsonl`** (seed 1, 4000 samples, 4645 tries, 271
   source files).
 
   | Variant | Samples |

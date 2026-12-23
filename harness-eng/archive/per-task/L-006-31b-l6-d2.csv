@@ -1,0 +1,5 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+L-006-31b-l6-d2,fastapi_14953,fastapi/fastapi,False,SUCCESS,352.0,352.1,0.0,32,28,28,8.0,4,0,560,1,75519ada2fc19658,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/L-006-31b-l6-d2/official/traces/trace_fastapi_14953.json
+L-006-31b-l6-d2,fastapi_14482,fastapi/fastapi,False,SUCCESS,464.1,464.2,0.0,29,27,28,8.0,4,0,9284,1,f4e620cdb10d1ab5,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/L-006-31b-l6-d2/official/traces/trace_fastapi_14482.json
+L-006-31b-l6-d2,fastapi_14099,fastapi/fastapi,False,SUCCESS,485.0,485.0,0.0,28,27,28,8.0,4,0,0,-1,,Agent exceeded session timeout (8.0 min),/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/L-006-31b-l6-d2/official/traces/trace_fastapi_14099.json
+L-006-31b-l6-d2,fastapi_15661,fastapi/fastapi,False,SUCCESS,491.9,492.0,0.0,17,16,28,8.0,4,0,1977,2,e026a7f57f38e8bf,Agent exceeded session timeout (8.0 min),/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/L-006-31b-l6-d2/official/traces/trace_fastapi_15661.json

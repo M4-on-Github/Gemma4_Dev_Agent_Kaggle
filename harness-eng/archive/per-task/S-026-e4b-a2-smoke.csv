@@ -1,0 +1,3 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+S-026-e4b-a2-smoke,fastapi_14459,fastapi/fastapi,False,SUCCESS,200.5,200.5,0.0,60,56,56,8.0,2,0,0,-1,,Agent exceeded tool call budget (56 calls),/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-026-e4b-a2-smoke/official/traces/trace_fastapi_14459.json
+S-026-e4b-a2-smoke,fastapi_14301,fastapi/fastapi,True,SUCCESS,389.0,389.1,0.0,81,56,56,8.0,2,0,618,0,5508bafb349eecf2,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-026-e4b-a2-smoke/official/traces/trace_fastapi_14301.json

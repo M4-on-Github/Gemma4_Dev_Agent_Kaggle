@@ -9,10 +9,10 @@
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=48G
 #SBATCH --time=6:00:00
-#SBATCH --output=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
-#SBATCH --error=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --output=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --error=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
 set -euo pipefail
-ROOT=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng
+ROOT=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng
 REPO=$(dirname "$ROOT")
 RUN_ID=${1:?run id}; MODE=${2:?gold, empty or patchdir}; COHORT=${3:?cohort file}; CONC=${4:-6}
 OUT="runs/$RUN_ID"; PATCHARGS=()

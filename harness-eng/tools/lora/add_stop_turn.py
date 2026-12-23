@@ -1,7 +1,7 @@
 """Append the model's own closing turn after the submit_patch response to trace_to_sft.py rows (L-006, 2026-11-21).
 
-  python3 -I tools/lora/add_stop_turn.py --in /data/mmyatmau/gemma4-lora/data/d2/31b-fast-lfold-a.jsonl \
-      --out /data/mmyatmau/gemma4-lora/data/d2/31b-fast-stop-lfold-a.jsonl
+  python3 -I tools/lora/add_stop_turn.py --in /path/to/data/gemma4-lora/data/d2/31b-fast-lfold-a.jsonl \
+      --out /path/to/data/gemma4-lora/data/d2/31b-fast-stop-lfold-a.jsonl
 
 Why: trace_to_sft.py rows end at the first submit_patch response, so no trained row shows the model stopping. The
 L-005 and L-003 adapters then kept calling submit_patch (rounds/L-006). This adds one assistant message with no
@@ -11,7 +11,7 @@ tool call comes between them. The chat template renders it in the same model tur
 
 Rows whose trace has no such step (the model called more tools, or stopped on a thought only) are kept unchanged
 and counted. Every other message of every row is unchanged. Rows hold trace text, so the output stays under
-/data/mmyatmau/gemma4-lora (plan.md:52); stdout carries counts only.
+/path/to/data/gemma4-lora (plan.md:52); stdout carries counts only.
 """
 import argparse
 import collections

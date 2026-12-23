@@ -4,10 +4,10 @@ the harness's vLLM loads (R-013). No peft, trl or datasets.
   # tokenizer only, no GPU: render every sample, check the loss spans, print counts
   apptainer exec env/harness.sif python3 -I tools/lora/train_lora.py --dry-run \
       --model models/gemma-4-e4b-it-qat-w4a16-ct --system-from-trace <an E4B trace of the frozen config> \
-      --tools /data/mmyatmau/gemma4-lora/schema/tools.json \
-      --data /data/mmyatmau/gemma4-lora/data/d1/synth-s1.jsonl:1500 \
-      --data /data/mmyatmau/gemma4-lora/data/d2/31b-all-lfold-a.jsonl --cap-per-task 8 \
-      --out /data/mmyatmau/gemma4-lora/adapters/<name>
+      --tools /path/to/data/gemma4-lora/schema/tools.json \
+      --data /path/to/data/gemma4-lora/data/d1/synth-s1.jsonl:1500 \
+      --data /path/to/data/gemma4-lora/data/d2/31b-all-lfold-a.jsonl --cap-per-task 8 \
+      --out /path/to/data/gemma4-lora/adapters/<name>
 
 Samples are chat rows ({"messages", "tool_names", "meta"}) from synth_edits.py (D1) or trace_to_sft.py (D2).
 - The system message is replaced by the frozen config's served system instruction (--system-from-trace or
@@ -40,7 +40,7 @@ TARGETS = ("q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down
 TC_OPEN, TC_CLOSE, TR_OPEN, TR_CLOSE = "<|tool_call>", "<tool_call|>", "<|tool_response>", "<tool_response|>"
 MODEL_OPEN = "<|turn>model\n"
 TURN_CLOSE = "<turn|>"
-OUT_ROOTS = ("/data/mmyatmau/gemma4-lora/",)
+OUT_ROOTS = ("/path/to/data/gemma4-lora/",)
 
 
 def served_modules(model_dir):

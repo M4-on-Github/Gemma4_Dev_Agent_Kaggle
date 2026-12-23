@@ -1,7 +1,7 @@
 # L-006 / L-007: adapters that learn to stop after submit_patch (pre-registration)
 
 Written 2026-11-21, before either training job is submitted. L-006 is the 31B arm, L-007 the E4B arm. Counts only; the
-data and adapters live under `/data/mmyatmau/gemma4-lora/` and never enter git (plan.md:52). L-003 Part 2 (a1 d1-d8)
+data and adapters live under `/path/to/data/gemma4-lora/` and never enter git (plan.md:52). L-003 Part 2 (a1 d1-d8)
 is still running and is read as written; nothing here changes it.
 
 ## Why: both adapters so far keep calling submit_patch
@@ -45,7 +45,7 @@ The served adapters, from their d1 traces (tool-call counts only):
 ## L-006: 31B l6
 
 - **Training.** Exactly L-005's command and readings, with `--data .../31b-fast-stop-lfold-a.jsonl` and
-  `--out /data/mmyatmau/gemma4-lora/adapters/L-006-f1`. Rank 16, alpha 32, lr 1e-4, 2 epochs, accumulation 2,
+  `--out /path/to/data/gemma4-lora/adapters/L-006-f1`. Rank 16, alpha 32, lr 1e-4, 2 epochs, accumulation 2,
   warmup 5, seed 1, `--packed --val-tasks 1 --max-len 16384`, one Ada, 4 CPUs, 128G, `--time 6:00:00`.
   - Dry run: 74 encoded (2 span mismatches), 66 train, 8 validation.
   - Training readings 1-2 of L-005 apply unchanged.
@@ -67,7 +67,7 @@ The served adapters, from their d1 traces (tool-call counts only):
 - **Training.** Exactly L-003 Part 1's command and readings (D1 `synth-s1.jsonl:1500` + D2 with `--cap-per-task 8`,
   `--val-tasks 3`, lr 1e-4, warmup 10, 2 epochs, accumulation 8, rank 16, alpha 32, seed 1, `--device-map single`,
   system prompt from `runs/R-011-e4b-base-tu5-d1/traces/trace_fastapi_11355.json`), with D2 =
-  `31b-all-stop-lfold-a.jsonl` and `--out /data/mmyatmau/gemma4-lora/adapters/L-007-a2`.
+  `31b-all-stop-lfold-a.jsonl` and `--out /path/to/data/gemma4-lora/adapters/L-007-a2`.
   - Dry run: 1500 D1 + 114 D2 encoded (a1: 1500 + 116), 1601 train, 13 validation, 0.841M trained tokens (a1
     0.842M).
   - L-003 training readings 1-2 apply unchanged.

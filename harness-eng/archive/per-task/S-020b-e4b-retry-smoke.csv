@@ -1,0 +1,5 @@
+run,instance_id,repo,resolved,status,duration_s,task_wall_s,setup_s,llm_calls,tool_calls,max_tool_calls,max_time_minutes,concurrency,total_tokens,patch_chars,test_exit_code,patch_sha256_16,error,trace
+S-020b-e4b-retry-smoke,fastapi_14794,fastapi/fastapi,False,SUCCESS,43.3,43.3,0.0,12,8,56,8.0,2,0,590,1,a8530b2596396d27,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-020b-e4b-retry-smoke/official/traces/trace_fastapi_14794.json
+S-020b-e4b-retry-smoke,fastapi_15661,fastapi/fastapi,False,SUCCESS,103.8,103.9,0.0,12,7,56,8.0,2,0,324,2,dbb87cedc62d4f95,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-020b-e4b-retry-smoke/official/traces/trace_fastapi_15661.json
+S-020b-e4b-retry-smoke,fastapi_14258,fastapi/fastapi,False,SUCCESS,173.5,173.6,0.0,32,27,56,8.0,2,0,587,2,b16ad1cf1aa9118a,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-020b-e4b-retry-smoke/official/traces/trace_fastapi_14258.json
+S-020b-e4b-retry-smoke,rich_3067,Textualize/rich,False,SUCCESS,43.1,43.1,0.0,13,9,56,8.0,2,0,843,1,6a340fa46f72f92d,,/home/USER/Gemma4_Dev_Agent_Kaggle/harness-eng/runs/S-020b-e4b-retry-smoke/official/traces/trace_rich_3067.json

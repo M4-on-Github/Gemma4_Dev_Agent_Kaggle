@@ -10,11 +10,11 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=64G
 #SBATCH --time=02:00:00
-#SBATCH --output=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
-#SBATCH --error=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --output=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --error=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
 set -euo pipefail
 
-ROOT=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng
+ROOT=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng
 REPO=$(dirname "$ROOT")
 SIF="$ROOT/env/harness.sif"
 RUN_ID=${1:?run id}; MODEL=${2:?model name}; shift 2

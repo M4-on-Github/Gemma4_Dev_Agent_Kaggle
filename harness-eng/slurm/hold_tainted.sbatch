@@ -10,7 +10,7 @@
 #SBATCH --mem=1G
 #SBATCH --time=08:00:00
 #SBATCH -J heng_hold
-#SBATCH --output=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --output=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
 while :; do
   u=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits | head -1)
   echo "$(date -u +%H:%M) used ${u} MiB"

@@ -2,7 +2,7 @@
 environments? No task data is read; only the installed packages' source (public libraries) is parsed with `ast`.
 
   sbatch -J heng_probe slurm/lora_py.sbatch P-001-e4b lib_probe.py --model models/gemma-4-e4b-it-qat-w4a16-ct \
-      --envs env/taskenvs/<one env per repository> --out /data/mmyatmau/gemma4-lora/probe/e4b.json
+      --envs env/taskenvs/<one env per repository> --out /path/to/data/gemma4-lora/probe/e4b.json
 
 Items, per library (top-level package), built from public `def`s in its modules:
 - EXIST: "Which of these is a function or class defined in module M?" one real name, three real names from other

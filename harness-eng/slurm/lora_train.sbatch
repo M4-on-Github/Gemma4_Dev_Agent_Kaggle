@@ -2,7 +2,7 @@
 # LoRA training or a load probe with tools/lora/train_lora.py (L-001/L-002, 2026-11-20).
 #   cd harness-eng
 #   sbatch -J heng_lora --constraint=QUADRORTX6000 -w pleiades-1-10 --gpus=1 slurm/lora_train.sbatch <run-id> <train_lora.py args>
-# The GPU type and count come from the command line. Data and adapters live under /data/mmyatmau/gemma4-lora
+# The GPU type and count come from the command line. Data and adapters live under /path/to/data/gemma4-lora
 # (bound explicitly: --containall hides /data); the job log carries counts and losses only.
 #SBATCH -p pleiades
 #SBATCH --constraint=RTX6000ADA
@@ -10,14 +10,14 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=64G
 #SBATCH --time=06:00:00
-#SBATCH --output=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
-#SBATCH --error=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --output=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --error=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
 set -euo pipefail
 
-ROOT=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng
+ROOT=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng
 REPO=$(dirname "$ROOT")
 SIF="$ROOT/env/harness.sif"
-DATA=/data/mmyatmau/gemma4-lora
+DATA=/path/to/data/gemma4-lora
 RUN_ID=${1:?run id}; shift
 cd "$ROOT"
 [ -f "$SIF" ] || { echo "$SIF missing"; exit 1; }

@@ -1,7 +1,7 @@
 # L-008: E4B solver self-distillation adapter (pre-registration)
 
 Written 2026-11-22, before the training job is submitted. Counts and losses only; samples and adapters stay under
-`/data/mmyatmau/gemma4-lora/` (plan.md:52). No ids, trace text or code here.
+`/path/to/data/gemma4-lora/` (plan.md:52). No ids, trace text or code here.
 
 ## Question
 
@@ -55,7 +55,7 @@ prompt, raise resolves on the 40 unseen `lfold-b` tasks in the shipping retry la
   1.0; seed 1. a1's settings (lr 1e-4, accumulation 8, 2 epochs) would give 30 steps on this data; the higher lr and
   the third epoch are the usual rejection-sampling settings for a small on-policy set. `epoch1/` and `epoch2/` are
   saved.
-- **Output.** `/data/mmyatmau/gemma4-lora/adapters/L-008-l8/`. Never committed.
+- **Output.** `/path/to/data/gemma4-lora/adapters/L-008-l8/`. Never committed.
 - **Budget.** About 2-4 Ada GPU-h.
 
 ### Training readings

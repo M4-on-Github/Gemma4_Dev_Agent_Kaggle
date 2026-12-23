@@ -1,9 +1,9 @@
 """L-009 (2026-11-27): SFT rows from the public SWE-smith trajectories (HF `SWE-bench/SWE-smith-trajectories`, split
 `tool`, MIT), mapped onto the harness's tools and prompts (D3 in rounds/L-001).
 
-  apptainer exec --bind /data/mmyatmau env/harness.sif python3 -I tools/lora/smith_to_sft.py \
-      --layout 31b --src /data/mmyatmau/gemma4-lora/data/d3/swe-smith-trajectories \
-      --out /data/mmyatmau/gemma4-lora/data/d3/smith-31b.jsonl [--exclude-repos FILE] [--max-calls 24]
+  apptainer exec --bind /path/to/data env/harness.sif python3 -I tools/lora/smith_to_sft.py \
+      --layout 31b --src /path/to/data/gemma4-lora/data/d3/swe-smith-trajectories \
+      --out /path/to/data/gemma4-lora/data/d3/smith-31b.jsonl [--exclude-repos FILE] [--max-calls 24]
   ... --layout e4b-solver --system trees/e4b-r020-retry/prompts/solver.md --out .../smith-e4b-solver.jsonl
 
 Kept: resolved trajectories with --min-calls..--max-calls mapped tool calls and at least one edit, whose every action
@@ -18,7 +18,7 @@ as the thought, cut to --thought-chars; train with `--default-train call` so onl
 Layouts: `31b` = harness task prompt (build_agent_prompt, no workspace tree) and a placeholder system message
 (train with --system-prompt); `e4b-solver` = the solver system prompt with the problem filled in plus ADK's identity
 line (train with --system-from-row), the request "Resolve the issue." as the user turn, five tools.
-Rows are public data plus our prompts; they stay under /data/mmyatmau/gemma4-lora. Stdout carries counts only.
+Rows are public data plus our prompts; they stay under /path/to/data/gemma4-lora. Stdout carries counts only.
 """
 import argparse
 import collections

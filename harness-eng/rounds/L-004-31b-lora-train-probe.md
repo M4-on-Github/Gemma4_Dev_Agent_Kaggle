@@ -1,7 +1,7 @@
 # L-004: 31B LoRA training probe on one Ada (pre-registration)
 
 Written 2026-11-20, before any job of this round is submitted. Counts and losses only; samples stay under
-`/data/mmyatmau/gemma4-lora/` (plan.md:52). The user asked for this probe ("do both on the adas", 2026-11-20);
+`/path/to/data/gemma4-lora/` (plan.md:52). The user asked for this probe ("do both on the adas", 2026-11-20);
 the other Ada slot goes to the next 31B orchestration round, R-015.
 
 ## Question
@@ -48,7 +48,7 @@ supported".
 2. **P1b**: the same at `--max-len 8192`. Runs only if P1 runs out of GPU memory on the longest row.
 3. **P3b, memorization**: the first 8 D1 rows after the seeded shuffle, 16 epochs, accumulation 1 (128 steps), lr
    2e-4, warmup 10, `--val-tasks 0`, as in L-002's P3b. Output goes to
-   `/data/mmyatmau/gemma4-lora/adapters/L-004-p3b/` and is never served. `--time 6:00:00`.
+   `/path/to/data/gemma4-lora/adapters/L-004-p3b/` and is never served. `--time 6:00:00`.
 
 **Budget.** Under 6 Ada GPU-h for the round. CPU loading takes an unknown share of each job's wall time, and it is
 recorded.

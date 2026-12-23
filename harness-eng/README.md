@@ -42,10 +42,12 @@ Order of work: config search first, LoRA after.
 | `env/` | the Apptainer definition's build output (`*.sif`) | no |
 | `adapters/` | trained LoRA weights | no |
 | `logs/` | SLURM job logs | no |
+| `archive/` | where everything went when the cluster copy was deleted (2026-12-22): per-task CSVs, restore steps; bulk outputs on branch `archive-data` | yes |
+| `inventory/` | map of every unit on disk before the deletion | yes |
 
 Everything stays inside this folder, weights and results included; nothing is placed under
-`/data/mmyatmau/`. The untracked paths are listed in `harness-eng/.gitignore`. The folder is under
-`/home/mmyatmau`, which has a 500 GB quota (64 GB used on 2026-11-17).
+`/path/to/data/`. The untracked paths are listed in `harness-eng/.gitignore`. The folder is under
+`/home/USER`, which has a 500 GB quota (64 GB used on 2026-11-17).
 
 **Why the inputs are not in git.** The competition rules forbid redistributing its data (tasks,
 snapshots, graphs, wheelhouse), and this repo is public, so pushing them would breach the rules
@@ -165,7 +167,7 @@ if the cluster cannot run jobs, report and wait.
 1. Inputs: fetched with `tools/fetch_inputs.sh` (Kaggle API, token in `../.env`); hashes in
    `inputs.sha256`. 43 past kernel bundles in `runs/kaggle/` (`tools/fetch_runs.py`).
 2. Image: `env/harness.sif` (11 GB), built by `slurm/build_env.sbatch` from `slurm/harness.def` over a
-   local copy of `/data/mmyatmau/gemma4_judge.sif`; no image pulled. Network installs approved by the
+   local copy of `/path/to/data/gemma4_judge.sif`; no image pulled. Network installs approved by the
    user 2026-11-18: torch 2.10.0 cu128 stack, litellm 1.82.4 and the missing PyPI dependencies, apt
    git and patch. `flashinfer-jit-cache` from the base is removed (it stops vLLM 0.19.1 starting).
    Resolved set: `slurm/harness.lock.txt`.

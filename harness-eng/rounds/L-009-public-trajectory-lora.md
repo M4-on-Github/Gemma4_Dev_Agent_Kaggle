@@ -14,7 +14,7 @@ teacher's solves (D3 in `rounds/L-001-lora-data-desk.md`).
 
 - **Source.** Hugging Face `SWE-bench/SWE-smith-trajectories`, split `tool` (MIT licence; 24,100 trajectories of an
   agent driven by two Claude Sonnet versions on synthetic bugs in public Python repositories; 9,427 resolved).
-  Downloaded 2026-11-27 to `/data/mmyatmau/gemma4-lora/data/d3/` (1.08 GB), on the user's instruction.
+  Downloaded 2026-11-27 to `/path/to/data/gemma4-lora/data/d3/` (1.08 GB), on the user's instruction.
 - **Conversion.** `tools/lora/smith_to_sft.py` (this commit): resolved trajectories with 4 to 24 mapped tool calls
   and at least one edit; the source agent's shell, view, replace, create and submit actions are mapped onto
   `run_command`, `read_file`, `edit_file`, `write_file` and `submit_patch`, with tool responses rebuilt in the

@@ -7,12 +7,12 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=48G
 #SBATCH --time=2:00:00
-#SBATCH --output=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
-#SBATCH --error=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --output=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
+#SBATCH --error=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng/logs/%x_%j.out
 set -euo pipefail
 
-ROOT=/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng
-BASE_SRC=/data/mmyatmau/gemma4_judge.sif       # the user's existing image; read once, never written
+ROOT=/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng
+BASE_SRC=/path/to/data/gemma4_judge.sif       # the user's existing image; read once, never written
 BASE="$ROOT/env/base/gemma4_judge.sif"         # the copy the build uses
 SIF="$ROOT/env/harness.sif"
 cd "$ROOT"

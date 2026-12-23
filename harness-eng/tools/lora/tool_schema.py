@@ -1,6 +1,6 @@
 """Dump the exact OpenAI-style tool list the served model sees, for rendering LoRA training samples.
 
-  apptainer exec env/harness.sif python3 -I tools/lora/tool_schema.py --out /data/mmyatmau/gemma4-lora/schema/tools.json
+  apptainer exec env/harness.sif python3 -I tools/lora/tool_schema.py --out /path/to/data/gemma4-lora/schema/tools.json
 
 Builds the harness's own tools (swegemma.tools.create_tools) on a dummy context, wraps them as ADK FunctionTools
 and converts each declaration with ADK's LiteLlm converter, the same path a served request takes. No model, no

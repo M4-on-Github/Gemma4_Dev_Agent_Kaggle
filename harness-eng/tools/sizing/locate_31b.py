@@ -22,7 +22,7 @@ import re
 import statistics
 import sys
 
-HE = "/home/mmyatmau/Gemma4_Dev_Agent_Kaggle/harness-eng"
+HE = "/path/to/Gemma4_Dev_Agent_Kaggle/harness-eng"
 sys.path.insert(0, os.path.join(HE, "tools"))
 import trace_vs_reference as tvr  # noqa: E402
 

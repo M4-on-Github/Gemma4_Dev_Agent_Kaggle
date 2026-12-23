@@ -1,7 +1,7 @@
 # L-003: first E4B adapter (a1), D1 + D2 fold A (pre-registration)
 
 Written 2026-11-20, before the training job is submitted. Counts and losses only; samples stay under
-`/data/mmyatmau/gemma4-lora/` (plan.md:52).
+`/path/to/data/gemma4-lora/` (plan.md:52).
 
 ## Question
 
@@ -30,7 +30,7 @@ on the frozen config.
 - **Optimization.** lr 1e-4, warmup 10, cosine; 2 epochs; accumulation 8 (about 401 steps); clip 1.0; seed 1.
   - P3/P3b showed the trainer learns slowly at a decaying lr over a low starting loss. A second epoch is the
     standard remedy, and the run also saves `epoch1/`, so one job gives a 1-epoch and a 2-epoch adapter.
-- **Output.** `/data/mmyatmau/gemma4-lora/adapters/L-003-a1/{epoch1,final}/`, in PEFT layout. It is never
+- **Output.** `/path/to/data/gemma4-lora/adapters/L-003-a1/{epoch1,final}/`, in PEFT layout. It is never
   committed.
 - **Budget.** About 13-17 Turing GPU-h at L-002's 4.36 ms per token (long D2 rows run up to 9 ms per token).
   None on Ada.
@@ -132,7 +132,7 @@ reading 2 picks one adapter by validation loss only; this arm measures the other
 | a1e1 | `adapters/trees/e4b-a1e1` | `cohorts/lfold-b.txt` (40) | 8 | `L-003-e4b-a1e1-tu127-d1..d8` |
 
 - **`e4b-a1e1`** is `e4b-full0` with `adapter: a1e1`, and `adapters/a1e1/` holds a copy of
-  `/data/mmyatmau/gemma4-lora/adapters/L-003-a1/epoch1/`. Nothing else in the tree changes. `adapters/` is
+  `/path/to/data/gemma4-lora/adapters/L-003-a1/epoch1/`. Nothing else in the tree changes. `adapters/` is
   gitignored, so the weights never enter git.
 - **Flags.** The same as Part 2: `--concurrency 4 --time-scale 12.7`, 4 CPUs, 64G, `HENG_SHIMS` off,
   `squeue -w pleiades-1-10` checked before each submit.
